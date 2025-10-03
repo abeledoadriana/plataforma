@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<title>Plataformas</title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta name="author" content="Adriana Abeledo" />
+<link rel="license" type="text/html" href="http://creativecommons.org/licenses/by-sa/4.0/" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<meta name="description" content="Plataformas" />
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<!--[if lt IE 9]><script type="text/javascript" src="exe_html5.js"></script><![endif]-->
+<script type="text/javascript" src="exe_jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-single-page"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<header id="header">
+<div id="headerContent">
+<h1>Plataformas</h1>
+</div>
+</header>
+<section id="main">
+<article class="node level-1-node" id="exe-node-0">
+<header class="nodeDecoration">
+<h1 id="exenode_0_Inicio" class="nodeTitle">Inicio</h1>
+</header>
+</article>
+<article class="node level-2-node" id="exe-node-1">
+<header class="nodeDecoration">
+<h1 id="exenode_1_JuegoconPlataformas" class="nodeTitle">Juego con Plataformas</h1>
+</header>
+<article class="iDevice_wrapper textIdevice" id="id0-1">
+<div class="iDevice emphasis0" >
+<div id="ta0_127_2" class="block iDevice_content">
+<div class="exe-text"><p>1-Al iniciar dibujar una imagen de fondo:</p>
+<p><img src="imagen.png" width="415" height="224" alt="1" /></p>
+<p>2- Agregamos una variable y fijamos el jugador a un objeto dibujado por nosotros. </p>
+<p>3- Fijamos que la mascota se mueva con los controles y cambiamos la velocidad, por ejemplo 70 x 70.</p>
+<p><img src="imagen.1.png" width="647" height="244" alt="2" /></p></div>
+</div>
+</div>
+</article>
+</article>
+<article class="node level-2-node" id="exe-node-2">
+<header class="nodeDecoration">
+<h1 id="exenode_2_MapadeTeselas" class="nodeTitle">Mapa de Teselas</h1>
+</header>
+<article class="iDevice_wrapper textIdevice em_iDevice" id="id2-2">
+<div class="iDevice emphasis1" >
+<header class="iDevice_header iDevice_header_noIcon"><h2 class="iDeviceTitle">Tilemap o mapa de teselas</h2></header>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta2_129_2" class="block iDevice_content">
+<div class="exe-text"><p>Ir a Escena:  </p>
+<p></p>
+<p><img src="imagen.4.png" width="550" height="103" alt="2" /></p>
+<p>y a Tilemap modificar el lienzo para que quede alargado, por ejemplo 52 x 16 y luego dibujar plataformas y por ejemplo, una lava debajo: </p>
+<p><img src="imagen.2.png" width="253" height="105" alt="2" /></p>
+<p><img src="imagen.3.png" width="612" height="188" alt="2" /></p>
+<p>En My Tyles generar un cuadrado de un color para indicar el lugar de partida del jugador  (mascota) y un cuadrado amarillo para colocar unas monedas:<br /><img src="imagen.5.png" width="880" height="595" alt="4" /></p>
+<p>También colocar alguna piedra, por ejemplo, para que, si la toca, pierda. </p>
+<p></p></div>
+</div>
+</div>
+</div>
+</div>
+</article>
+</article>
+<article class="node level-2-node" id="exe-node-3">
+<header class="nodeDecoration">
+<h1 id="exenode_3_Hacerqueeljugadorcaigaenpicada" class="nodeTitle">Hacer que el jugador caiga en picada</h1>
+</header>
+<article class="iDevice_wrapper textIdevice" id="id3-3">
+<div class="iDevice emphasis0" >
+<div id="ta3_130_2" class="block iDevice_content">
+<div class="exe-text"><p>Ubicar a la mascota en el lugar de partida.</p>
+<p>Hacer que la cámara siempre siga a la mascota. </p>
+<p><img src="imagen.6.png" width="599" height="178" alt="5" /></p>
+<p>Luego hacer que la mascota caiga: que la aceleración en el eje de las y se modifique por 200:</p>
+<p>para ello usamos una función en Juego:</p>
+<p><img src="imagen.7.png" width="286" height="243" alt="4" /></p>
+<p>Luego, para que la mascota no caiga de las plataformas hay que editar para transformar en paredes las plataformas (como ya se ha hecho en juegos anteriores).</p>
+<p>Para hacer transparente el cuadrado rojo:</p>
+<p>Ir a escena y posicionar el ratón encima del cuadrado donde se verá  la posición. En este caso es 2,2 que significa columna 2, fila 2:</p>
+<p><img src="imagen.8.png" width="361" height="122" alt="7" /></p>
+<p>Aquí agregamos de poner transparente a la baldosa que está en la columna 2 y fila 2. </p>
+<p><img src="imagen.9.png" width="707" height="158" alt="7" /></p>
+<p></p>
+<p></p></div>
+</div>
+</div>
+</article>
+</article>
+<article class="node level-2-node" id="exe-node-4">
+<header class="nodeDecoration">
+<h1 id="exenode_4_Transformarenmonedas" class="nodeTitle">Transformar en monedas</h1>
+</header>
+<article class="iDevice_wrapper textIdevice" id="id4-4">
+<div class="iDevice emphasis0" >
+<div id="ta4_131_2" class="block iDevice_content">
+<div class="exe-text"><p>Ahora te toca a tí.</p>
+<p>Debes transformar los cuadrados amarillos en monedas, y que no se vea el cuadrado amarillo. (Ya lo hemos hecho en otros ejercicios).</p>
+<p></p></div>
+</div>
+</div>
+</article>
+</article>
+</section>
+<div id="packageLicense" class="cc cc-by-sa">
+<p><span>Obra publicada con</span> <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Licencia Creative Commons Reconocimiento Compartir igual 4.0</a></p>
+</div>
+
+
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="_intef_js.js"></script></body>
+</html>
